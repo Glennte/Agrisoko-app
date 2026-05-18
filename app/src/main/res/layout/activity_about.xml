@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".About">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Info"
+        android:textColor="@android:color/white"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:background="@drawable/shape"
+        android:layout_marginTop="60dp"
+        android:layout_margin="20dp"
+        android:textSize="28sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:id="@+id/textview"
+        android:layout_marginBottom="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginStart="16dp"
+        android:textColor="@color/black"
+        android:text="Agrisoko is your trusted digital marketplace for fresh and high-quality agricultural products. Designed to connect farmers directly with buyers, the app offers a smooth experience through easy sign up and sign in features.
+
+With integrated M-Pesa payments, Agrisoko ensures secure, fast, and convenient transactions. Whether you are a farmer looking to expand your market or a customer searching for fresh produce, Agrisoko makes buying and selling simple, reliable, and efficient.
+"/>
+
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/inputText"
+
+        android:drawablePadding="10dp"
+        android:hint="Type something to speak"
+        android:inputType="text"
+        android:textColor="#000"
+        android:padding="10dp"
+        />
+
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:id="@+id/speakButton"
+        android:text="Listen"
+        android:gravity="left"
+        android:fontFamily="sans-serif-condensed-light"
+        android:textSize="20dp"
+        android:padding="10dp"/>
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.wxs=_.y("dXAm3d",[]);
+}catch(e){_._DumpException(e)}
+try{
+_.v("dXAm3d");
+var alK=class extends _.gs{oa(a){a.event.preventDefault();a=_.Um(a.targetElement.el(),"DIV");this.notify("jzO9Ef",a)}};alK.prototype.$wa$NWakme=function(){return this.oa};_.ls(_.wxs,alK);
+_.x();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.

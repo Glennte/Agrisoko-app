@@ -1,0 +1,41 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.v("abd");
+var mKu=function(a){var b="",c=21;for(let d=0;d<a.length;d++)d%4!=3&&(b+=String.fromCharCode(a[d]^c),c++);return b};_.nKu=mKu([97,119,115,111,107]);_.oKu=mKu([97,119,115,111,107,123]);_.pKu=mKu([118,115,121,107,108,124,104,119,68,127,114,105,114]);_.qKu=mKu([101,126,118,102,118,125,118,109,126]);_.rKu=mKu([116,116,115,108]);_.sKu=mKu([113,115,99,107]);_.tKu=mKu([113,115,117,107]);_.uKu=mKu([58,127,122,103,121,126,127,98,104,51,109,124,118,123,15,76,81,90,13,95,67,76,64,118]);
+_.x();
+}catch(e){_._DumpException(e)}
+try{
+_.zHr=_.y("TDFkye",[]);
+}catch(e){_._DumpException(e)}
+try{
+_.v("TDFkye");
+var vKu=function(a){typeof a==="string"&&(a=_.sm(a));if(a)return _.$m(a,"display")!=="none"&&_.$m(a,"visibility")!=="hidden"&&a.offsetHeight>0},wKu=function(a){var b=0;for(let c in a)if(a[c].e)if(a[c].b)b++;else return!1;return b>0},xKu=function(a={}){var b={};b[_.sKu]={e:!!a[_.sKu],b:!vKu(_.nKu)};b[_.tKu]={e:!!a[_.tKu],b:!vKu(_.oKu)};return b},yKu=function(a){var b=[];for(let c in a)a[c].e&&b.push(`${c}:`+(a[c].b?"1":"0"));return b.join(",")},zKu=function(a,b){a=String(a);b&&(a+=`,${b}`);google.log(_.qKu,
+a)},AKu=function(a,b,c=2){if(c<1)zKu(7,b);else{var d=new Image;d.onerror=()=>{AKu(a,b,c-1)};d.src=a}},BKu=function(a={}){if(a[_.rKu]&&vKu(_.pKu)){a=xKu(a);var b=yKu(a);wKu(a)?zKu(1,"0,"+b):zKu(0,b);(0,_.zf)(()=>{AKu(_.uKu,"aa")})}};_.ls(_.zHr,class extends _.gs{constructor(){super();BKu(google.pmc.abd)}});
+_.x();
+}catch(e){_._DumpException(e)}
+try{
+_.rPr=_.y("Zihehd",[]);
+}catch(e){_._DumpException(e)}
+try{
+var poh,soh,voh,woh,noh,ooh,qoh,moh;poh=function(){_.vn(moh);noh("kne","enabled");moh=_.qe(ooh,"keydown",a=>{a.keyCode!==13&&a.keyCode!==32||noh("kne","selected")})};soh=function(){_.vn(qoh);qoh=_.tn(ooh,"mousedown",()=>{_.roh()},{capture:!0})};voh=function(){_.vn(qoh);qoh=_.qe(ooh,"keydown",a=>{_.toh.indexOf(a.keyCode)!==-1&&_.uoh()})};_.roh=function(){_.pm.remove(ooh,woh);_.xoh&&_.vn(moh);voh()};_.uoh=function(){_.pm.add(ooh,woh);_.xoh&&poh();soh()};_.yoh=function(){return _.pm.contains(ooh,woh)};
+_.zoh=function(a){woh="zAoYTe";noh=a;voh()};_.xoh=!1;_.toh=[9];ooh=document.documentElement;
+}catch(e){_._DumpException(e)}
+try{
+_.v("Zihehd");
+_.ls(_.rPr,class extends _.gs{constructor(){super();_.zoh(this.oa)}oa(a,b){_.$g().Hc(a,b).log()}});
+_.x();
+}catch(e){_._DumpException(e)}
+try{
+_.aNr=_.y("mf2ifc",[]);
+}catch(e){_._DumpException(e)}
+try{
+var xVd,zVd,BVd;xVd=function(a){var b;(b=!a.parentElement)||(a.ownerDocument&&a.ownerDocument.defaultView?(b=a.ownerDocument.defaultView.getComputedStyle(a))&&b.visibility==="hidden"?b=!1:(b=a.getBoundingClientRect(),b=b.width>0&&b.height>0):b=!0);return b?a:xVd(a.parentElement)};zVd=function(a){if(a){var b=new yVd;for(let f of Object.keys(a)){var c=document.getElementById(f)||document.documentElement.querySelector(`img[data-iid="${f}"]`);if(c){var d=b,e=a[f];d.oa.oa(c,e)||d.Aa.oa(c,e)}}}};
+_.AVd=function(){zVd(google.ldi);zVd(google.pim);google.lfj?google.sx(null,()=>{zVd(google.ldilf)}):google.dclc(()=>{zVd(google.ldilf)})};BVd=class{constructor(a){this.rootMargin=a;this.lj=null}GMa(){if(this.lj)return!0;try{return this.lj=new IntersectionObserver((a,b)=>{a=a.filter(c=>c.isIntersecting);for(let c of a)a=c.target,this.Ca(a),b.unobserve(a)},{rootMargin:this.rootMargin,threshold:[0]}),!0}catch(a){return!1}}};var CVd=class extends BVd{constructor(){super("0px");this.Aa=new Map;this.Ba=new Map}oa(a,b){if(a.hasAttribute("data-atf"))return!1;if(this.GMa()){this.Ba.set(a,b);b=xVd(a);if(b===a){var c;a:{for(c=a;c;c=c.parentElement)if(c.tagName==="G-SCROLLING-CAROUSEL"||c.classList.contains("XNfAUb"))break a;c=null}c&&(b=c)}(c=this.Aa.get(b))?c.push(a):this.Aa.set(b,[a]);this.lj.observe(b);return!0}return!1}Ca(a){if(a=this.Aa.get(a))for(let b of a)a=this.Ba.get(b),_.zYb(b,a)}};var DVd=class extends BVd{constructor(){super("400px");this.Aa=new Map}oa(a,b){(google.c.timl||Number(a.getAttribute("data-atf"))&1?0:this.GMa())?(this.Aa.set(a,b),this.lj.observe(a)):_.zYb(a,b);return!0}Ca(a){var b=this.Aa.get(a);_.zYb(a,b)}};var yVd=class{constructor(){this.oa=new CVd;this.Aa=new DVd}};
+}catch(e){_._DumpException(e)}
+try{
+_.v("mf2ifc");
+_.ls(_.aNr,class extends _.gs{constructor(){super();_.AVd()}});
+_.x();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.

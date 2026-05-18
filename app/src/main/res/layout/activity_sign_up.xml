@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".SignUp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign up"
+        android:textSize="30sp"
+        android:background="@drawable/shape"
+        android:textAlignment="center"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="30dp"
+
+        />
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25sp"
+        android:drawablePadding="10dp"
+        android:drawableStart="@drawable/conn"
+        android:hint="Username"
+        android:drawableTint="#EF6C00"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:layout_margin="20dp"
+        android:background="@drawable/edittext"
+        />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:drawablePadding="14dp"
+        android:drawableStart="@drawable/mai"
+        android:hint="Email"
+        android:drawableTint="#EF6C00"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:layout_margin="20dp"
+        android:background="@drawable/edittext"
+        />
+
+    <EditText
+        android:id="@+id/phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:drawablePadding="10dp"
+        android:drawableStart="@drawable/phon"
+        android:hint="Phone(optional)"
+        android:drawableTint="#EF6C00"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:layout_margin="20dp"
+        android:background="@drawable/edittext"
+        />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:drawablePadding="10dp"
+        android:drawableStart="@drawable/conn"
+        android:hint="Password"
+        android:drawableTint="#EF6C00"
+        android:inputType="textPassword"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:layout_margin="20dp"
+        android:background="@drawable/edittext"
+        />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIGN UP"
+        android:id="@+id/register"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#29350D"
+        android:textSize="30dp"
+
+
+        />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Already have an account? "
+            android:textSize="25dp"
+            android:textStyle="bold"
+           />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign In"
+            android:id="@+id/signup_link"
+
+            android:textSize="25dp"
+            android:textStyle="italic"
+            android:textColor="#4FCA50" />
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>

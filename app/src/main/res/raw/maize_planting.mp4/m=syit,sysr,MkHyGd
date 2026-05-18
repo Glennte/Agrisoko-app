@@ -1,0 +1,19 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.Af(_.Xq);
+}catch(e){_._DumpException(e)}
+try{
+var TRb=[1,2],VRb=function(a,b,c){a.Ea===0&&(b?a.Na=_.qe(a.Ca.get().document.body,"mousedown",d=>{URb(a,d)},!0):(_.xKa&&(a.Pa=_.qe(a.Ca.get().document.body,"touchstart",d=>{URb(a,d)&&!c&&(d.stopPropagation(),d.preventDefault())},{capture:!0,passive:!1})),a.Ha=_.qe(a.Ca.get().document.body,"click",d=>{URb(a,d)},!0)));a.Ea++},ZRb=function(a){a.hb||(a.hb=a.Ba.getEventTarget().listen("FWkcec",b=>{if(a.oa){var c=a.Ba.getState();if(c)if(Number(c.id)===Number(a.oa.historyId))a.oa.xjc();else for(let d of a.Aa.values())d.eventTypes.has(4)&&
+WRb(a,d,4,void 0,b)}else if(b=XRb(a))if(c=a.Va.get(b))a.Va.delete(b),YRb(a,c)}))},$Rb=function(a,b,c,d){a.oa&&!a.oa.listener&&(a.oa.listener=b);var e=a.Ba.getState().id;a.oa&&a.oa.listener.element===b.element&&a.oa.historyId===e||a.Da!==0||(e=a.Ba.getState(),d=Object.assign({},e?e.userData:void 0,{Pdd:d}),a.Ba.pushAsync(void 0,d).then(f=>{a.oa={historyId:f,xjc:c,listener:b}}))},aSb=function(a,b,c=!0){a.Aa.delete(_.of(b.element))&&(b.eventTypes.has(1)&&(a.Ea--,a.Ea===0&&(a.Na?(_.vn(a.Na),a.Na=null):
+(a.Pa&&(_.vn(a.Pa),a.Pa=null),a.Ha&&(_.vn(a.Ha),a.Ha=null)))),b.eventTypes.has(2)&&(a.Ma--,a.Ma===0&&(_.vn(a.Ta),a.Ta=null)),b.eventTypes.has(3)&&(a.Ka--,a.Ka===0&&(_.vn(a.Ra),a.Ra=null)),b.eventTypes.has(4)&&(a.Da--,a.Da===0&&c&&a.Ba.pop(a.oa.historyId)))},WRb=function(a,b,c,d,e){try{var f=b.onDismiss(c,d,e)}catch(g){_.ea(g)}d=f===!1;d||(c=b.eventTypes.has(4)&&c!==4,aSb(a,b,c));return!d},URb=function(a,b){var c=b.target;for(let d of[...a.Aa.values()].reverse())if(d.eventTypes.has(1)){if(!_.Yg(d.element,
+c)&&WRb(a,d,1,c,b))return!0;break}return!1},XRb=function(a){return(a=a.Ba.getState())&&(a=a.userData)&&a.Pdd?a.Pdd:null},YRb=function(a,b){a.oa={historyId:a.Ba.getState().id,xjc:b,listener:null};b()},bSb=class extends _.ho{static Sa(){return{service:{window:_.fo,history:_.$u}}}constructor(a){super();this.Ca=a.service.window;this.Ba=a.service.history;this.Aa=new Map;this.Ea=0;this.Na=this.Pa=this.Ha=null;this.Ma=0;this.Ta=null;this.Ka=0;this.Ra=null;this.Da=0;this.oa=this.hb=null;this.Va=new Map}listen(a,
+b,c=TRb,d=!1,e=!1,f=!1,g,h){var k=_.of(a);c=new Set(c);if(e)this.unlisten(a);else if(this.Aa.has(k))throw Error("vf");this.Aa.set(k,{element:a,onDismiss:b,eventTypes:c});c.has(1)&&VRb(this,d,f);c.has(2)&&(this.Ma===0&&(this.Ta=_.qe(this.Ca.get().document.body,"keydown",l=>{if(l.keyCode===27){for(let n of this.Aa.values())n.eventTypes.has(2)&&WRb(this,n,2,void 0,l);l.stopPropagation();l.preventDefault()}return f},!0)),this.Ma++);c.has(3)&&(this.Ka===0&&(this.Ra=_.qe(this.Ca.get().document.body,"focus",
+l=>{var n=l.target;for(let q of this.Aa.values())!q.eventTypes.has(3)||_.ng(n)&&n.nodeType>0&&_.Yg(q.element,n)||WRb(this,q,3,n,l);return f},!0)),this.Ka++);c.has(4)&&(ZRb(this),a=this.Aa.get(k),$Rb(this,a,g,h),this.Da++)}unlisten(a,b=!0){(a=this.Aa.get(_.of(a)))&&aSb(this,a,b)}dismiss(a){(a=this.Aa.get(_.of(a)))&&WRb(this,a,0)}hasListener(a){return this.Aa.has(_.of(a))}Wa(a,b){ZRb(this);XRb(this)===b?YRb(this,a):this.Va.set(b,a)}};_.Zf(_.F0a,bSb);
+}catch(e){_._DumpException(e)}
+try{
+_.v("MkHyGd");
+
+_.x();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
